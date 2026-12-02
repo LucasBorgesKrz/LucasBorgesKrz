@@ -2,7 +2,7 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas na Universidade Ceuma e desenvolvedor de visão computacional na Granorte S/A, em São Luís (MA).
 
-No estágio trabalho com detecção de veículos e leitura de placas usando YOLOv8, EasyOCR e OpenCV. O código desse projeto pertence à empresa e fica em repositório privado.
+No meu projeto, trabalho com detecção de veículos e leitura de placas usando YOLOv8, EasyOCR e OpenCV. O código desse projeto pertence à empresa e fica em repositório privado.
 
 Aqui estão os trabalhos da faculdade e os meus projetos de estudo. Os que eu mais recomendo olhar:
 
