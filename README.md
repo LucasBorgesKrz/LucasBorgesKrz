@@ -1,6 +1,6 @@
 # Lucas Borges
 
-Estudante de Análise e Desenvolvimento de Sistemas na Universidade Ceuma e estagiário de visão computacional na Granorte S/A, em São Luís (MA).
+Estudante de Análise e Desenvolvimento de Sistemas na Universidade Ceuma e desenvolvedor de visão computacional na Granorte S/A, em São Luís (MA).
 
 No estágio trabalho com detecção de veículos e leitura de placas usando YOLOv8, EasyOCR e OpenCV. O código desse projeto pertence à empresa e fica em repositório privado.
 
