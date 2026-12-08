@@ -3,7 +3,7 @@
 Estudante de Análise e Desenvolvimento de Sistemas na CEUMA e desenvolvedor de visão computacional na Granorte, em São Luís (MA).
 
 <a href="https://lucasborgeskrz.github.io"><img src="botoes/portfolio.svg" alt="Portfólio" height="44"></a>
-<a href="https://lucasborgeskrz.github.io/assets/curriculo-lucas-borges-krziminski.pdf"><img src="botoes/curriculo.svg" alt="Currículo em PDF" height="44"></a>
+<a href="https://lucasborgeskrz.github.io/assets/curriculo-lucas-borges-krziminski.pdf?v=2"><img src="botoes/curriculo.svg" alt="Currículo em PDF" height="44"></a>
 <a href="https://www.linkedin.com/in/lucas-borges-krziminski"><img src="botoes/linkedin.svg" alt="LinkedIn" height="44"></a>
 <a href="mailto:lucasborgesk0@gmail.com"><img src="botoes/email.svg" alt="E-mail" height="44"></a>
 
