@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Lucas Borges Krziminski, visão computacional, dados e back-end">
+  <defs>
+    <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#16212a" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b0f12" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b0f12" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" fill="#0b0f12"/>
+  <rect width="1200" height="280" fill="url(#grade)"/>
+  <rect width="1200" height="280" fill="url(#fade)"/>
+
+  <!-- cantos de câmera -->
+  <g fill="none" stroke="#3dff8f" stroke-width="3" stroke-linecap="square">
+    <path d="M24 64V24H64"/><path d="M1136 24H1176V64"/>
+    <path d="M24 216V256H64"/><path d="M1136 256H1176V216"/>
+  </g>
+
+  <!-- topo -->
+  <circle cx="58" cy="46" r="6" fill="#ff4d4d"/>
+  <text x="74" y="51" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#9fb2bd" letter-spacing="2">REC · SÃO LUÍS, MA</text>
+
+  <!-- nome -->
+  <text x="58" y="140" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="-1">Lucas Borges</text>
+  <text x="58" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="none" stroke="#e8f1f5" stroke-width="1.6" letter-spacing="1">KRZIMINSKI</text>
+  <text x="58" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" fill="#3dff8f" letter-spacing="1">visão computacional · dados · back-end</text>
+
+  <!-- placa detectada -->
+  <g transform="translate(790 78)">
+    <rect x="-14" y="-14" width="372" height="148" rx="4" fill="none" stroke="#3dff8f" stroke-width="2.5"/>
+    <rect x="-14" y="-40" width="170" height="26" fill="#3dff8f"/>
+    <text x="-6" y="-21" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#06130b">placa · lida</text>
+    <rect x="0" y="0" width="344" height="120" rx="12" fill="#f4f6f7" stroke="#1d2a33" stroke-width="3"/>
+    <rect x="0" y="0" width="344" height="30" rx="12" fill="#1f4aa8"/>
+    <rect x="0" y="16" width="344" height="14" fill="#1f4aa8"/>
+    <text x="172" y="21" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="6">BRASIL</text>
+    <text x="172" y="92" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="62" font-weight="700" fill="#10171c" letter-spacing="4">SNC4<tspan fill="#0f9d58">G</tspan>97</text>
+  </g>
+</svg>
