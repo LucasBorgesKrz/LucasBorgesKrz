@@ -65,5 +65,5 @@ Os outros repositórios são exercícios de Java e atividades de banco de dados 
 ## Agora
 
 - Segunda fase do projeto do basculante: rotular imagens para saber se a caçamba está limpa ou suja.
-- Fluxos no n8n ligados ao Gmail e a modelos de linguagem, para tirar dados organizados de e-mails.
+- Fluxos de automação no n8n integrados a modelos de linguagem.
 - Praticando lógica de programação e orientação a objetos em Java.
