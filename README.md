@@ -1,6 +1,6 @@
-<img src="banner.svg" alt="Lucas Borges Krziminski, visão computacional, dados e back-end" width="100%">
+<img src="banner.svg" alt="Lucas Borges Krziminski, desenvolvedor de software: back-end, dados, IA e visão computacional" width="100%">
 
-Estudante de Análise e Desenvolvimento de Sistemas na CEUMA e desenvolvedor de visão computacional na Granorte, em São Luís (MA).
+Estudante de Análise e Desenvolvimento de Sistemas na CEUMA e desenvolvedor de software na Granorte, em São Luís (MA). Trabalho com back-end e APIs, bancos de dados, IA e visão computacional.
 
 <a href="https://lucasborgeskrz.github.io"><img src="botoes/portfolio.svg" alt="Portfólio" height="44"></a>
 <a href="https://lucasborgeskrz.github.io/assets/curriculo-lucas-borges-krziminski.pdf?v=2"><img src="botoes/curriculo.svg" alt="Currículo em PDF" height="44"></a>
